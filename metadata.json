@@ -1,0 +1,6 @@
+{
+  "name": "TRASTORA",
+  "description": "Trust deserves proof. AI-powered complaint investigation platform for resolving disputes between customers and merchants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
